@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.env
+*.pem
+*.crx
+*.xpi
+*.zip
+phantom/
+temp/
+ChromeWebDriver/
+geckodriver/
